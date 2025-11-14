@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Khmer Horror Script Generator",
+  "description": "An application to generate professional, scary YouTube narration scripts in the Khmer language using Gemini. Simply provide a topic and get a complete, 1000-word script with emotional cues for the narrator.",
+  "requestFramePermissions": []
+}
